@@ -22,7 +22,7 @@ pipeline {
         stage('Run App') {
             steps {
                 // Ensure the JAR name matches your pom.xml artifactId
-                sh 'java -jar target/MyMavenGuava-1.0-SNAPSHOT.jar'
+                sh 'mvn exec:java -Dexec.mainClass="com.example.App"'
             }
         }
     }
