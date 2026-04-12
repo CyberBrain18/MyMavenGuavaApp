@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/your-username/MyMavenGuava.git'
+                git branch: 'master', url: 'https://github.com/CyberBrain18/MyMavenGuavaApp.git'
             }
         }
         stage('Build') {
